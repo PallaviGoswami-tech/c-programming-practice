@@ -1,6 +1,5 @@
 # c-programming-practice
 My C programming learning and practice repository.
-# C Programming Practice
 
 This repository contains my C programming learning journey, practice questions, and solutions.
 
