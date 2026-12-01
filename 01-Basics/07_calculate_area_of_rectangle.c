@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main()
+{
+    float length, breadth;
+    float area, perimeter;
+
+    printf("Enter length: ");
+    scanf("%f", &length);
+
+    printf("Enter breadth: ");
+    scanf("%f", &breadth);
+
+    area = length * breadth;
+    perimeter = 2 * (length + breadth);
+
+    printf("\nResults\n");
+    printf("-------\n");
+    printf("Area of Rectangle = %.2f\n", area);
+    printf("Perimeter of Rectangle = %.2f\n", perimeter);
+
+    return 0;
+}
